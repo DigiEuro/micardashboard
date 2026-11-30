@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-11-30",
+    "timestamp": "2026-11-30T08:10:10.771Z",
+    "changes": {
+      "casps": {
+        "added": [
+          "meine Volksbank Raiffeisenbank eG (Germany)",
+          "Volksbank Vechta eG (Germany)",
+          "Volksbank Plochingen eG (Germany)",
+          "VR-Bank Ismaning Hallbergmoos Neufahrn eG (Germany)",
+          "VENGA EUROPE, S.L. (Spain)",
+          "Altery Connect EU B.V. (Netherlands)",
+          "ILIRIKA borzno posredniška hiša d.d. (Slovenia)"
+        ],
+        "removed": []
+      },
+      "nonCompliant": {
+        "added": [
+          "Maturesorio (Italy)"
+        ],
+        "removed": []
+      }
+    }
+  },
+  {
     "date": "2026-11-19",
     "timestamp": "2026-11-19T14:44:46.603Z",
     "changes": {

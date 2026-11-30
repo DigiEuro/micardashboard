@@ -1,13 +1,12 @@
 {
-  "total": 179,
+  "total": 181,
   "byType": {
     "lei_checksum_failed": 7,
-    "malformed_url": 156,
+    "malformed_url": 160,
     "repeated_service_code": 3,
     "encoding_artefact": 2,
     "non_url_in_website_field": 6,
-    "exact_duplicate": 1,
-    "multi_authorisation": 4
+    "multi_authorisation": 3
   },
   "anomalies": [
     {
@@ -1398,8 +1397,41 @@
     },
     {
       "type": "malformed_url",
-      "entityKey": "9845000E4A7414709361",
+      "entityKey": "529900DXTOU2U9IZDY54",
       "sourceRow": 190,
+      "name": "meine Volksbank Raiffeisenbank eG",
+      "country": "Germany",
+      "detail": "Website value \"www.vb-rb.de\" was repaired to \"https://www.vb-rb.de\".",
+      "values": [
+        "www.vb-rb.de"
+      ]
+    },
+    {
+      "type": "malformed_url",
+      "entityKey": "5299002L2ADKMUUHYE52",
+      "sourceRow": 192,
+      "name": "Volksbank Plochingen eG",
+      "country": "Germany",
+      "detail": "Website value \"www.volksbank-plochingen.de\" was repaired to \"https://www.volksbank-plochingen.de\".",
+      "values": [
+        "www.volksbank-plochingen.de"
+      ]
+    },
+    {
+      "type": "malformed_url",
+      "entityKey": "529900TW43QJ0F6TWD45",
+      "sourceRow": 193,
+      "name": "VR-Bank Ismaning Hallbergmoos Neufahrn eG",
+      "country": "Germany",
+      "detail": "Website value \"www.vrbank-ihn.de\" was repaired to \"https://www.vrbank-ihn.de\".",
+      "values": [
+        "www.vrbank-ihn.de"
+      ]
+    },
+    {
+      "type": "malformed_url",
+      "entityKey": "9845000E4A7414709361",
+      "sourceRow": 194,
       "name": "Penning Financial Services ApS",
       "country": "Denmark",
       "detail": "Website value \"www.penning.io\" was repaired to \"https://www.penning.io\".",
@@ -1410,7 +1442,7 @@
     {
       "type": "malformed_url",
       "entityKey": "98450010C0CB6A4E8A79",
-      "sourceRow": 193,
+      "sourceRow": 197,
       "name": "Northstake ApS",
       "country": "Denmark",
       "detail": "Website value \"www.northstake.dk\" was repaired to \"https://www.northstake.dk\".",
@@ -1421,7 +1453,7 @@
     {
       "type": "malformed_url",
       "entityKey": "K8MS7FD7N5Z2WQ51AZ71",
-      "sourceRow": 200,
+      "sourceRow": 204,
       "name": "Banco Bilbao Vizcaya Argentaria S.A.",
       "country": "Spain",
       "detail": "Website value \"www.bbva.es\" was repaired to \"https://www.bbva.es\".",
@@ -1432,7 +1464,7 @@
     {
       "type": "malformed_url",
       "entityKey": "5493000LM0MZ4JPMGM90",
-      "sourceRow": 201,
+      "sourceRow": 205,
       "name": "OPEN BANK S.A.",
       "country": "Spain",
       "detail": "Website value \"www.openbank.es\" was repaired to \"https://www.openbank.es\".",
@@ -1443,7 +1475,7 @@
     {
       "type": "malformed_url",
       "entityKey": "549300CQ9NLEHMRCU505",
-      "sourceRow": 202,
+      "sourceRow": 206,
       "name": "CECABANK S.A.",
       "country": "Spain",
       "detail": "Website value \"www.cecabank.es\" was repaired to \"https://www.cecabank.es\".",
@@ -1454,7 +1486,7 @@
     {
       "type": "malformed_url",
       "entityKey": "9598007R5LSUJLGLS853",
-      "sourceRow": 203,
+      "sourceRow": 207,
       "name": "Bitcoinforme S.L.",
       "country": "Spain",
       "detail": "Website value \"bit2me.com\" was repaired to \"https://bit2me.com\".",
@@ -1465,7 +1497,7 @@
     {
       "type": "malformed_url",
       "entityKey": "213800IMKAUV5KW28586",
-      "sourceRow": 204,
+      "sourceRow": 208,
       "name": "RENTA 4 BANCO S.A.",
       "country": "Spain",
       "detail": "Website value \"www.r4.com\" was repaired to \"https://www.r4.com\".",
@@ -1476,7 +1508,7 @@
     {
       "type": "malformed_url",
       "entityKey": "959800B6XCG14MKLTJ51",
-      "sourceRow": 208,
+      "sourceRow": 212,
       "name": "CROSSMINT EUROPE S.L.",
       "country": "Spain",
       "detail": "Website value \"www.crossmint.com\" was repaired to \"https://www.crossmint.com\".",
@@ -1487,7 +1519,7 @@
     {
       "type": "malformed_url",
       "entityKey": "959800AZN23P7F30C189",
-      "sourceRow": 209,
+      "sourceRow": 213,
       "name": "CRIPTAN TRADE S.L.",
       "country": "Spain",
       "detail": "Website value \"www.criptan.com\" was repaired to \"https://www.criptan.com\".",
@@ -1498,7 +1530,7 @@
     {
       "type": "malformed_url",
       "entityKey": "nc:4ae34990c9f1",
-      "sourceRow": 211,
+      "sourceRow": 215,
       "name": "PROSEGUR CUSTODIA DE ACTIVOS DIGITALES S.L.U.",
       "country": "Spain",
       "detail": "Website value \"www.prosegurcrypto.com\" was repaired to \"https://www.prosegurcrypto.com\".",
@@ -1509,7 +1541,7 @@
     {
       "type": "lei_checksum_failed",
       "entityKey": "549300746K71T6YJCV41",
-      "sourceRow": 214,
+      "sourceRow": 218,
       "name": "FINTECH PAYMENTS PSC S.L.",
       "country": "Spain",
       "detail": "LEI 549300746K71T6YJCV41 has the right shape but fails the ISO 17442 check digits. It is still used as this entity's identifier; verify it against GLEIF.",
@@ -1519,8 +1551,19 @@
     },
     {
       "type": "malformed_url",
+      "entityKey": "95980056YZ3H2T2ADP41",
+      "sourceRow": 221,
+      "name": "VENGA EUROPE, S.L.",
+      "country": "Spain",
+      "detail": "Website value \"www.venga.com\" was repaired to \"https://www.venga.com\".",
+      "values": [
+        "www.venga.com"
+      ]
+    },
+    {
+      "type": "malformed_url",
       "entityKey": "984500C5A9YK55041179",
-      "sourceRow": 258,
+      "sourceRow": 263,
       "name": "BCASH SOCIETE ANONYME",
       "country": "Greece",
       "detail": "Website value \"www.bcash.eu\" was repaired to \"https://www.bcash.eu\".",
@@ -1531,7 +1574,7 @@
     {
       "type": "malformed_url",
       "entityKey": "2138009N1SHZPPM84705",
-      "sourceRow": 259,
+      "sourceRow": 264,
       "name": "XENIOS BLOCKCHAIN GROUP S.A.",
       "country": "Greece",
       "detail": "Website value \"www.xeniosblockchaingroup.com\" was repaired to \"https://www.xeniosblockchaingroup.com\".",
@@ -1542,7 +1585,7 @@
     {
       "type": "malformed_url",
       "entityKey": "213800VHQNZ72RU8CW51",
-      "sourceRow": 260,
+      "sourceRow": 265,
       "name": "CAPITAL WALLET GREECE S.A.",
       "country": "Greece",
       "detail": "Website value \"www.capitalwallet.com/eu\" was repaired to \"https://www.capitalwallet.com/eu\".",
@@ -1553,7 +1596,7 @@
     {
       "type": "malformed_url",
       "entityKey": "213800OYHR1MPQ5VJL60",
-      "sourceRow": 261,
+      "sourceRow": 266,
       "name": "PIRAEUS BANK Société Anonyme (S.A.)",
       "country": "Greece",
       "detail": "Website value \"www.piraeusbank.gr/\" was repaired to \"https://www.piraeusbank.gr/\".",
@@ -1564,7 +1607,7 @@
     {
       "type": "malformed_url",
       "entityKey": "9845007FA1A8E1DE3989",
-      "sourceRow": 271,
+      "sourceRow": 276,
       "name": "Legend Financial Ireland Limited",
       "country": "Ireland",
       "detail": "Website value \"www.legendtrading.com\" was repaired to \"https://www.legendtrading.com\".",
@@ -1575,7 +1618,7 @@
     {
       "type": "malformed_url",
       "entityKey": "635400NEDOJDEJEQZQ77",
-      "sourceRow": 272,
+      "sourceRow": 277,
       "name": "Push Virtual Assets Ireland Limited",
       "country": "Ireland",
       "detail": "Website value \"push.co\" was repaired to \"https://push.co\".",
@@ -1586,7 +1629,7 @@
     {
       "type": "malformed_url",
       "entityKey": "nc:086c5a3d0a9f",
-      "sourceRow": 273,
+      "sourceRow": 278,
       "name": "Ramp Swaps (Ireland) Limited",
       "country": "Ireland",
       "detail": "Website value \"rampnetwork.com\" was repaired to \"https://rampnetwork.com\".",
@@ -1597,7 +1640,7 @@
     {
       "type": "non_url_in_website_field",
       "entityKey": "213800QBQVHWRBHJTA89",
-      "sourceRow": 274,
+      "sourceRow": 279,
       "name": "Paysafe Payment Solutions Limited.",
       "country": "Ireland",
       "detail": "Website field contains \"www.skrill.com www.neteller.com\", which is not a URL. Kept as raw text; no link is rendered.",
@@ -1608,7 +1651,7 @@
     {
       "type": "malformed_url",
       "entityKey": "984500F75CJ82D8B7D76",
-      "sourceRow": 276,
+      "sourceRow": 281,
       "name": "Confirmo Limited",
       "country": "Ireland",
       "detail": "Website value \"confirmo.eu\" was repaired to \"https://confirmo.eu\".",
@@ -1619,7 +1662,7 @@
     {
       "type": "malformed_url",
       "entityKey": "984500FD0NZ8949F4363",
-      "sourceRow": 277,
+      "sourceRow": 282,
       "name": "Pionew Ireland Limited",
       "country": "Ireland",
       "detail": "Website value \"www.webot.com/eu\" was repaired to \"https://www.webot.com/eu\".",
@@ -1630,7 +1673,7 @@
     {
       "type": "malformed_url",
       "entityKey": "98450043FB90T6REA408",
-      "sourceRow": 278,
+      "sourceRow": 283,
       "name": "StoneX Digital International Limited",
       "country": "Ireland",
       "detail": "Website value \"www.stonex.com\" was repaired to \"https://www.stonex.com\".",
@@ -1641,7 +1684,7 @@
     {
       "type": "malformed_url",
       "entityKey": "8156006C715AAACC5D19",
-      "sourceRow": 282,
+      "sourceRow": 287,
       "name": "CHECKSIG S.R.L. SOCIETÀ BENEFIT",
       "country": "Italy",
       "detail": "Website value \"WWW.CHECKSIG.COM\" was repaired to \"https://WWW.CHECKSIG.COM\".",
@@ -1652,7 +1695,7 @@
     {
       "type": "malformed_url",
       "entityKey": "8945000EH59XYZHK0B92",
-      "sourceRow": 285,
+      "sourceRow": 290,
       "name": "CONIO S.R.L.",
       "country": "Italy",
       "detail": "Website value \"www.conio.com\" was repaired to \"https://www.conio.com\".",
@@ -1663,7 +1706,7 @@
     {
       "type": "malformed_url",
       "entityKey": "549300I7OIUB41P86L19",
-      "sourceRow": 286,
+      "sourceRow": 291,
       "name": "BANCA SELLA",
       "country": "Italy",
       "detail": "Website value \"www.sella.it\" was repaired to \"https://www.sella.it\".",
@@ -1674,7 +1717,7 @@
     {
       "type": "malformed_url",
       "entityKey": "894500I5LYET12OFII30",
-      "sourceRow": 291,
+      "sourceRow": 296,
       "name": "YOUHODLER ITALY S.R.L.",
       "country": "Italy",
       "detail": "Website value \"www.youhodler.eu\" was repaired to \"https://www.youhodler.eu\".",
@@ -1685,7 +1728,7 @@
     {
       "type": "malformed_url",
       "entityKey": "529900QHHMJYY9QSAC33",
-      "sourceRow": 296,
+      "sourceRow": 301,
       "name": "Celsion Bank AG",
       "country": "Liechtenstein",
       "detail": "Website value \"www.celsion-finance.com\" was repaired to \"https://www.celsion-finance.com\".",
@@ -1696,7 +1739,7 @@
     {
       "type": "malformed_url",
       "entityKey": "529900AAZRC5LYVR7134",
-      "sourceRow": 303,
+      "sourceRow": 308,
       "name": "Paymonade AG",
       "country": "Liechtenstein",
       "detail": "Website value \"www.paymonade.tech\" was repaired to \"https://www.paymonade.tech\".",
@@ -1707,7 +1750,7 @@
     {
       "type": "encoding_artefact",
       "entityKey": "984500F14CA4571AAC11",
-      "sourceRow": 313,
+      "sourceRow": 318,
       "name": "Coinbase Luxembourg S.A.",
       "country": "Luxembourg",
       "detail": "Website value \"https.//coinbase.com\" was repaired to \"https://coinbase.com\".",
@@ -1718,7 +1761,7 @@
     {
       "type": "lei_checksum_failed",
       "entityKey": "969500OA6NVZB5BXAB29",
-      "sourceRow": 317,
+      "sourceRow": 322,
       "name": "B2C2 Europe Sarl",
       "country": "Luxembourg",
       "detail": "LEI 969500OA6NVZB5BXAB29 has the right shape but fails the ISO 17442 check digits. It is still used as this entity's identifier; verify it against GLEIF.",
@@ -1729,7 +1772,7 @@
     {
       "type": "malformed_url",
       "entityKey": "254900MVWQXMF77YZP65",
-      "sourceRow": 321,
+      "sourceRow": 326,
       "name": "Bridge Building S.A.",
       "country": "Luxembourg",
       "detail": "Website value \"www.bridge.xyz\" was repaired to \"https://www.bridge.xyz\".",
@@ -1740,7 +1783,7 @@
     {
       "type": "repeated_service_code",
       "entityKey": "2549000KEHDV2LWRRZ45",
-      "sourceRow": 323,
+      "sourceRow": 328,
       "name": "Ripple Payments Europe S.A.",
       "country": "Luxembourg",
       "detail": "Service code(s) listed more than once in a single record: exchange crypto",
@@ -1751,7 +1794,7 @@
     {
       "type": "malformed_url",
       "entityKey": "648800CZ0UN5M4WVZ402",
-      "sourceRow": 334,
+      "sourceRow": 339,
       "name": "Atrya Technologies SIA",
       "country": "Latvia",
       "detail": "Website value \"www.hansepay.de\" was repaired to \"https://www.hansepay.de\".",
@@ -1762,7 +1805,7 @@
     {
       "type": "malformed_url",
       "entityKey": "54930069NLWEIGLHXU42",
-      "sourceRow": 336,
+      "sourceRow": 341,
       "name": "OKX Europe Limited",
       "country": "Malta",
       "detail": "Website value \"www.okx.com\" was repaired to \"https://www.okx.com\".",
@@ -1773,7 +1816,7 @@
     {
       "type": "malformed_url",
       "entityKey": "984500DEID7B03J77118",
-      "sourceRow": 337,
+      "sourceRow": 342,
       "name": "BP23 CA Limited",
       "country": "Malta",
       "detail": "Website value \"www.bitpanda.com\" was repaired to \"https://www.bitpanda.com\".",
@@ -1784,7 +1827,7 @@
     {
       "type": "malformed_url",
       "entityKey": "2549005CVR5HH70FDO07",
-      "sourceRow": 338,
+      "sourceRow": 343,
       "name": "Foris DAX MT Limited",
       "country": "Malta",
       "detail": "Website value \"crypto.com\" was repaired to \"https://crypto.com\".",
@@ -1795,7 +1838,7 @@
     {
       "type": "malformed_url",
       "entityKey": "254900FESD7AF56FOQ37",
-      "sourceRow": 339,
+      "sourceRow": 344,
       "name": "Zillion Bits Limited",
       "country": "Malta",
       "detail": "Website value \"www.zbx.com\" was repaired to \"https://www.zbx.com\".",
@@ -1806,7 +1849,7 @@
     {
       "type": "malformed_url",
       "entityKey": "5299000X84JRI8MS7D35",
-      "sourceRow": 340,
+      "sourceRow": 345,
       "name": "Altarius Asset Management Limited",
       "country": "Malta",
       "detail": "Website value \"www.altariusgroup.com\" was repaired to \"https://www.altariusgroup.com\".",
@@ -1817,7 +1860,7 @@
     {
       "type": "malformed_url",
       "entityKey": "2138002QAMX8PPKSO715",
-      "sourceRow": 341,
+      "sourceRow": 346,
       "name": "Gemini Intergalactic EU Ltd",
       "country": "Malta",
       "detail": "Website value \"www.gemini.com\" was repaired to \"https://www.gemini.com\".",
@@ -1828,7 +1871,7 @@
     {
       "type": "malformed_url",
       "entityKey": "984500EBA2E9980CDD80",
-      "sourceRow": 342,
+      "sourceRow": 347,
       "name": "Socios Europe Services Limited",
       "country": "Malta",
       "detail": "Website value \"www.socios.com\" was repaired to \"https://www.socios.com\".",
@@ -1839,7 +1882,7 @@
     {
       "type": "malformed_url",
       "entityKey": "984500D6A0F945BB5A15",
-      "sourceRow": 343,
+      "sourceRow": 348,
       "name": "Gate Technology Limited",
       "country": "Malta",
       "detail": "Website value \"www.gate.com/en-eu\" was repaired to \"https://www.gate.com/en-eu\".",
@@ -1850,7 +1893,7 @@
     {
       "type": "malformed_url",
       "entityKey": "254900GDCT8070R2VV26",
-      "sourceRow": 344,
+      "sourceRow": 349,
       "name": "Blockchain.com Operations (Malta) Limited",
       "country": "Malta",
       "detail": "Website value \"www.blockchain.com\" was repaired to \"https://www.blockchain.com\".",
@@ -1861,7 +1904,7 @@
     {
       "type": "malformed_url",
       "entityKey": "9845001DD90AF543DC90",
-      "sourceRow": 345,
+      "sourceRow": 350,
       "name": "Payhound Limited",
       "country": "Malta",
       "detail": "Website value \"www.payhound.com\" was repaired to \"https://www.payhound.com\".",
@@ -1872,7 +1915,7 @@
     {
       "type": "malformed_url",
       "entityKey": "9845008E8QA4CCFE5F68",
-      "sourceRow": 346,
+      "sourceRow": 351,
       "name": "Damex Digital LTD",
       "country": "Malta",
       "detail": "Website value \"www.damex.io\" was repaired to \"https://www.damex.io\".",
@@ -1883,7 +1926,7 @@
     {
       "type": "non_url_in_website_field",
       "entityKey": "984500F9M4XF7C5E5E25",
-      "sourceRow": 349,
+      "sourceRow": 354,
       "name": "Olmipay Limited",
       "country": "Malta",
       "detail": "Website field contains \"Olmipay.com (upcoming)\", which is not a URL. Kept as raw text; no link is rendered.",
@@ -1894,7 +1937,7 @@
     {
       "type": "lei_checksum_failed",
       "entityKey": "984500457TABOA3BZ224",
-      "sourceRow": 352,
+      "sourceRow": 357,
       "name": "Zap (Strike) Europe Limited",
       "country": "Malta",
       "detail": "LEI 984500457TABOA3BZ224 has the right shape but fails the ISO 17442 check digits. It is still used as this entity's identifier; verify it against GLEIF.",
@@ -1905,7 +1948,7 @@
     {
       "type": "non_url_in_website_field",
       "entityKey": "nc:6226ff0404ee",
-      "sourceRow": 375,
+      "sourceRow": 380,
       "name": "EU Internet Ventures B.V.",
       "country": "Netherlands",
       "detail": "Website field contains \"https://banxa.com https://www.osl-pay.com/\", which is not a URL. Kept as raw text; no link is rendered.",
@@ -1914,21 +1957,9 @@
       ]
     },
     {
-      "type": "exact_duplicate",
-      "entityKey": "254900QWGNL1STBZDC19",
-      "sourceRow": 401,
-      "name": "Uphold Digital Assets Europe, Unipessoal Lda",
-      "country": "Portugal",
-      "detail": "Identical to source row #396. Both rows are retained.",
-      "values": [
-        "401",
-        "396"
-      ]
-    },
-    {
       "type": "malformed_url",
       "entityKey": "894500QKMN1PCG2V7U40",
-      "sourceRow": 402,
+      "sourceRow": 408,
       "name": "Safello AB",
       "country": "Sweden",
       "detail": "Website value \"www.safello.com\" was repaired to \"https://www.safello.com\".",
@@ -1979,21 +2010,6 @@
       "detail": "2 authorisation records for one legal entity. A firm may hold more than one authorisation; this is not a duplicate.",
       "values": [
         "DekaBank Deutsche Girozentrale"
-      ]
-    },
-    {
-      "type": "multi_authorisation",
-      "entityKey": "254900QWGNL1STBZDC19",
-      "sourceRow": 396,
-      "sourceRows": [
-        396,
-        401
-      ],
-      "name": "Uphold Digital Assets Europe, Unipessoal Lda",
-      "country": "Portugal",
-      "detail": "2 authorisation records for one legal entity. A firm may hold more than one authorisation; this is not a duplicate.",
-      "values": [
-        "Uphold Digital Assets Europe, Unipessoal Lda"
       ]
     }
   ]
