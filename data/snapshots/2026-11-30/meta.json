@@ -1,0 +1,9 @@
+{
+  "observed": "2026-11-30",
+  "esmaSnapshotDate": "2026-11-27",
+  "counts": {
+    "casps": 415,
+    "emts": 26,
+    "non-compliant": 218
+  }
+}

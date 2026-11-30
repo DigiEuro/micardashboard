@@ -2953,6 +2953,62 @@
   },
   {
     "id": 190,
+    "name": "meine Volksbank Raiffeisenbank eG",
+    "lei": "529900DXTOU2U9IZDY54",
+    "authority": "BaFin",
+    "memberState": "Germany",
+    "services": [
+      "execution"
+    ],
+    "serviceCodeRaw": "e. execution of orders for crypto-assets on behalf of clients",
+    "websites": [
+      "www.vb-rb.de"
+    ]
+  },
+  {
+    "id": 191,
+    "name": "Volksbank Vechta eG",
+    "lei": "529900S5P5N8SBXTZG56",
+    "authority": "BaFin",
+    "memberState": "Germany",
+    "services": [
+      "execution"
+    ],
+    "serviceCodeRaw": "e. execution of orders for crypto-assets on behalf of clients",
+    "websites": [
+      "https://www.vbvechta.de"
+    ]
+  },
+  {
+    "id": 192,
+    "name": "Volksbank Plochingen eG",
+    "lei": "5299002L2ADKMUUHYE52",
+    "authority": "BaFin",
+    "memberState": "Germany",
+    "services": [
+      "execution"
+    ],
+    "serviceCodeRaw": "e. execution of orders for crypto-assets on behalf of clients",
+    "websites": [
+      "www.volksbank-plochingen.de"
+    ]
+  },
+  {
+    "id": 193,
+    "name": "VR-Bank Ismaning Hallbergmoos Neufahrn eG",
+    "lei": "529900TW43QJ0F6TWD45",
+    "authority": "BaFin",
+    "memberState": "Germany",
+    "services": [
+      "execution"
+    ],
+    "serviceCodeRaw": "e. execution of orders for crypto-assets on behalf of clients",
+    "websites": [
+      "www.vrbank-ihn.de"
+    ]
+  },
+  {
+    "id": 194,
     "name": "Penning Financial Services ApS",
     "lei": "9845000E4A7414709361",
     "authority": "DFSA",
@@ -2972,7 +3028,7 @@
     ]
   },
   {
-    "id": 191,
+    "id": 195,
     "name": "Lunar Block A/S",
     "lei": "984500DD714F66B77454",
     "authority": "DFSA",
@@ -2987,7 +3043,7 @@
     ]
   },
   {
-    "id": 192,
+    "id": 196,
     "name": "GC Exchange A/S",
     "lei": "254900TM3KOYH0SY8V19",
     "authority": "DFSA",
@@ -3004,7 +3060,7 @@
     ]
   },
   {
-    "id": 193,
+    "id": 197,
     "name": "Northstake ApS",
     "lei": "98450010C0CB6A4E8A79",
     "authority": "DFSA",
@@ -3020,7 +3076,7 @@
     ]
   },
   {
-    "id": 194,
+    "id": 198,
     "name": "Coinify ApS",
     "lei": "9845009Q9DDAE03FDE38",
     "authority": "DFSA",
@@ -3037,7 +3093,7 @@
     ]
   },
   {
-    "id": 195,
+    "id": 199,
     "name": "Januar ApS",
     "lei": "984500A43E7FFC73CR76",
     "authority": "DFSA",
@@ -3053,7 +3109,7 @@
     ]
   },
   {
-    "id": 196,
+    "id": 200,
     "name": "SafeLynx Technologies ApS",
     "lei": "9845003F777K7DFF4E96",
     "authority": "DFSA",
@@ -3067,7 +3123,7 @@
     ]
   },
   {
-    "id": 197,
+    "id": 201,
     "name": "Lightyear Europe AS",
     "lei": "254900BBBJZF2IE8EN54",
     "authority": "EFSA",
@@ -3083,7 +3139,7 @@
     ]
   },
   {
-    "id": 198,
+    "id": 202,
     "name": "AS LHV Pank",
     "lei": "529900GJOSVHI055QR67",
     "authority": "EFSA",
@@ -3098,7 +3154,7 @@
     ]
   },
   {
-    "id": 199,
+    "id": 203,
     "name": "Lightspark Payments Europe AS",
     "lei": "6488O0OC79779MZX1E44",
     "authority": "EFSA",
@@ -3115,7 +3171,7 @@
     ]
   },
   {
-    "id": 200,
+    "id": 204,
     "name": "Banco Bilbao Vizcaya Argentaria S.A.",
     "lei": "K8MS7FD7N5Z2WQ51AZ71",
     "authority": "CNMV",
@@ -3131,7 +3187,7 @@
     ]
   },
   {
-    "id": 201,
+    "id": 205,
     "name": "OPEN BANK S.A.",
     "lei": "5493000LM0MZ4JPMGM90",
     "authority": "CNMV",
@@ -3146,7 +3202,7 @@
     ]
   },
   {
-    "id": 202,
+    "id": 206,
     "name": "CECABANK S.A.",
     "lei": "549300CQ9NLEHMRCU505",
     "authority": "CNMV",
@@ -3162,7 +3218,7 @@
     ]
   },
   {
-    "id": 203,
+    "id": 207,
     "name": "Bitcoinforme S.L.",
     "lei": "9598007R5LSUJLGLS853",
     "authority": "CNMV",
@@ -3182,7 +3238,7 @@
     ]
   },
   {
-    "id": 204,
+    "id": 208,
     "name": "RENTA 4 BANCO S.A.",
     "lei": "213800IMKAUV5KW28586",
     "authority": "CNMV",
@@ -3198,7 +3254,7 @@
     ]
   },
   {
-    "id": 205,
+    "id": 209,
     "name": "KUTXABANK S.A.",
     "lei": "549300U4LIZV0REEQQ46",
     "authority": "CNMV",
@@ -3214,7 +3270,7 @@
     ]
   },
   {
-    "id": 206,
+    "id": 210,
     "name": "CAIXABANK S.A.",
     "lei": "7CUNS533WID6K7DGFI87",
     "authority": "CNMV",
@@ -3231,7 +3287,7 @@
     ]
   },
   {
-    "id": 207,
+    "id": 211,
     "name": "DUE NETWORK S.L.",
     "lei": "89450026TTLUZJV1XM36",
     "authority": "CNMV",
@@ -3246,7 +3302,7 @@
     ]
   },
   {
-    "id": 208,
+    "id": 212,
     "name": "CROSSMINT EUROPE S.L.",
     "lei": "959800B6XCG14MKLTJ51",
     "authority": "CNMV",
@@ -3262,7 +3318,7 @@
     ]
   },
   {
-    "id": 209,
+    "id": 213,
     "name": "CRIPTAN TRADE S.L.",
     "lei": "959800AZN23P7F30C189",
     "authority": "CNMV",
@@ -3279,7 +3335,7 @@
     ]
   },
   {
-    "id": 210,
+    "id": 214,
     "name": "MINOS GLOBAL S.L.",
     "lei": "959800U0R44NN5DJC930",
     "authority": "CNMV",
@@ -3299,7 +3355,7 @@
     ]
   },
   {
-    "id": 211,
+    "id": 215,
     "name": "PROSEGUR CUSTODIA DE ACTIVOS DIGITALES S.L.U.",
     "lei": "",
     "authority": "CNMV",
@@ -3315,7 +3371,7 @@
     ]
   },
   {
-    "id": 212,
+    "id": 216,
     "name": "IQANA TECHNOLOGIES S.L.",
     "lei": "959800AZT2DVBLZQY241",
     "authority": "CNMV",
@@ -3329,7 +3385,7 @@
     ]
   },
   {
-    "id": 213,
+    "id": 217,
     "name": "BASQUE PAY S.L.",
     "lei": "9598005WW6HZ4V82BZ26",
     "authority": "CNMV",
@@ -3343,7 +3399,7 @@
     ]
   },
   {
-    "id": 214,
+    "id": 218,
     "name": "FINTECH PAYMENTS PSC S.L.",
     "lei": "549300746K71T6YJCV41",
     "authority": "CNMV",
@@ -3357,7 +3413,7 @@
     ]
   },
   {
-    "id": 215,
+    "id": 219,
     "name": "PRAKMA MARKETS S.L.",
     "lei": "959800BLRZ4Z36U5HK79",
     "authority": "CNMV",
@@ -3373,7 +3429,7 @@
     ]
   },
   {
-    "id": 216,
+    "id": 220,
     "name": "ABANCA CORPORACION BANCARIA, S.A.",
     "lei": "54930056IRBXK0Q1FP96",
     "authority": "CNMV",
@@ -3389,7 +3445,23 @@
     ]
   },
   {
-    "id": 217,
+    "id": 221,
+    "name": "VENGA EUROPE, S.L.",
+    "lei": "95980056YZ3H2T2ADP41",
+    "authority": "CNMV",
+    "memberState": "Spain",
+    "services": [
+      "custody",
+      "execution",
+      "transfer"
+    ],
+    "serviceCodeRaw": "a. providing custody and administration of crypto-assets on behalf of clients.|e. execution of orders for crypto-assets on behalf of clients.|j. providing transfer services for crypto-assets on behalf of clients.",
+    "websites": [
+      "www.venga.com"
+    ]
+  },
+  {
+    "id": 222,
     "name": "Coinmotion Oy",
     "lei": "743700PZG5RRF7SA4Q58",
     "authority": "FIN-FSA",
@@ -3406,7 +3478,7 @@
     ]
   },
   {
-    "id": 218,
+    "id": 223,
     "name": "Tesseract Investment Oy",
     "lei": "743700GULNWPBLJ7A022",
     "authority": "FIN-FSA",
@@ -3424,7 +3496,7 @@
     ]
   },
   {
-    "id": 219,
+    "id": 224,
     "name": "Bittimaatti Oy",
     "lei": "7437009FHK501IOCWZ66",
     "authority": "FIN-FSA",
@@ -3438,7 +3510,7 @@
     ]
   },
   {
-    "id": 220,
+    "id": 225,
     "name": "NorthCrypto Oy",
     "lei": "743700CHRVVP342JOA67",
     "authority": "FIN-FSA",
@@ -3455,7 +3527,7 @@
     ]
   },
   {
-    "id": 221,
+    "id": 226,
     "name": "Kvarn Capital Oy",
     "lei": "9845009F15A5B9FD7F45",
     "authority": "FIN-FSA",
@@ -3472,7 +3544,7 @@
     ]
   },
   {
-    "id": 222,
+    "id": 227,
     "name": "DEBLOCK SAS",
     "lei": "254900XTUI35BGIBXP21",
     "authority": "AMF",
@@ -3488,7 +3560,7 @@
     ]
   },
   {
-    "id": 223,
+    "id": 228,
     "name": "GOin SAS",
     "lei": "894500LM6DICD790FQ34",
     "authority": "AMF",
@@ -3508,7 +3580,7 @@
     ]
   },
   {
-    "id": 224,
+    "id": 229,
     "name": "CACEIS BANK",
     "lei": "96950023SCR9X9F3L662",
     "authority": "AMF",
@@ -3524,7 +3596,7 @@
     ]
   },
   {
-    "id": 225,
+    "id": 230,
     "name": "BITSTACK DIGITAL ASSETS SAS",
     "lei": "894500RKZ3TVTPIF7V84",
     "authority": "AMF",
@@ -3542,7 +3614,7 @@
     ]
   },
   {
-    "id": 226,
+    "id": 231,
     "name": "METAL GEAR SAS",
     "lei": "969500PQYLQG3CSJ5041",
     "authority": "AMF",
@@ -3559,7 +3631,7 @@
     ]
   },
   {
-    "id": 227,
+    "id": 232,
     "name": "COINSHARES ASSET MANAGEMENT",
     "lei": "969500DBF3ZL9U0KUA51",
     "authority": "AMF",
@@ -3574,7 +3646,7 @@
     ]
   },
   {
-    "id": 228,
+    "id": 233,
     "name": "FINCTEK UE SAS",
     "lei": "969500PTJJZTCE0I3B60",
     "authority": "AMF",
@@ -3593,7 +3665,7 @@
     ]
   },
   {
-    "id": 229,
+    "id": 234,
     "name": "RELAI EU SASU",
     "lei": "9695003EKRFOMYXJQL11",
     "authority": "AMF",
@@ -3607,7 +3679,7 @@
     ]
   },
   {
-    "id": 230,
+    "id": 235,
     "name": "SOCIETE GENERALE - FORGE",
     "lei": "969500FX8K40ZDW4F377",
     "authority": "AMF",
@@ -3623,7 +3695,7 @@
     ]
   },
   {
-    "id": 231,
+    "id": 236,
     "name": "BANQUE DELUBAC ET CIE",
     "lei": "969500A4IPKVUBH3CA90",
     "authority": "AMF",
@@ -3643,7 +3715,7 @@
     ]
   },
   {
-    "id": 232,
+    "id": 237,
     "name": "COMETH SAS",
     "lei": "894500R5KSX3ZKIHSA46",
     "authority": "AMF",
@@ -3659,7 +3731,7 @@
     ]
   },
   {
-    "id": 233,
+    "id": 238,
     "name": "FIPTO PI SAS",
     "lei": "969500A0DYUNF5NX9R84",
     "authority": "AMF",
@@ -3677,7 +3749,7 @@
     ]
   },
   {
-    "id": 234,
+    "id": 239,
     "name": "HEXARQ SAS",
     "lei": "969500TD4VXAOPXPVW02",
     "authority": "AMF",
@@ -3695,7 +3767,7 @@
     ]
   },
   {
-    "id": 235,
+    "id": 240,
     "name": "BLOCKNODES SAS",
     "lei": "969500PZJWT3TD1SUI59",
     "authority": "AMF",
@@ -3714,7 +3786,7 @@
     ]
   },
   {
-    "id": 236,
+    "id": 241,
     "name": "CIRCLE INTERNET FINANCIAL EUROPE SAS",
     "lei": "969500OYUDADGZKCR583",
     "authority": "AMF",
@@ -3729,7 +3801,7 @@
     ]
   },
   {
-    "id": 237,
+    "id": 242,
     "name": "DESKOIN SAS",
     "lei": "969500QH6WD4FO79B261",
     "authority": "AMF",
@@ -3748,7 +3820,7 @@
     ]
   },
   {
-    "id": 238,
+    "id": 243,
     "name": "COINHOUSE SAS",
     "lei": "969500E5GFHK2RKF8251",
     "authority": "AMF",
@@ -3768,7 +3840,7 @@
     ]
   },
   {
-    "id": 239,
+    "id": 244,
     "name": "QWARKS SAS",
     "lei": "969500CMLNBIVUUD9A09",
     "authority": "AMF",
@@ -3787,7 +3859,7 @@
     ]
   },
   {
-    "id": 240,
+    "id": 245,
     "name": "PAYTOP SAS",
     "lei": "969500VA4A8CRCS2N988",
     "authority": "AMF",
@@ -3803,7 +3875,7 @@
     ]
   },
   {
-    "id": 241,
+    "id": 246,
     "name": "RUFIJI CAPITAL SAS",
     "lei": "969500FUWSKQEO5J7H72",
     "authority": "AMF",
@@ -3821,7 +3893,7 @@
     ]
   },
   {
-    "id": 242,
+    "id": 247,
     "name": "KEYROCK FR SAS",
     "lei": "9845001BAFC53ODN8C90",
     "authority": "AMF",
@@ -3839,7 +3911,7 @@
     ]
   },
   {
-    "id": 243,
+    "id": 248,
     "name": "Bpifrance Investissement",
     "lei": "96950082Z6KUVA6TW686",
     "authority": "AMF",
@@ -3853,7 +3925,7 @@
     ]
   },
   {
-    "id": 244,
+    "id": 249,
     "name": "RCUBE ASSET MANAGEMENT",
     "lei": "529900X4PRL0DZNPT990",
     "authority": "AMF",
@@ -3868,7 +3940,7 @@
     ]
   },
   {
-    "id": 245,
+    "id": 250,
     "name": "PAYMIUM SAS",
     "lei": "969500D241WXU9J7MI33",
     "authority": "AMF",
@@ -3887,7 +3959,7 @@
     ]
   },
   {
-    "id": 246,
+    "id": 251,
     "name": "LEONOD SARL",
     "lei": "969500O878F3MGJCYV50",
     "authority": "AMF",
@@ -3901,7 +3973,7 @@
     ]
   },
   {
-    "id": 247,
+    "id": 252,
     "name": "MERIA SAS",
     "lei": "969500UJSWU20FEXQ504",
     "authority": "AMF",
@@ -3920,7 +3992,7 @@
     ]
   },
   {
-    "id": 248,
+    "id": 253,
     "name": "ALPHACAP DIGITAL ASSETS SAS",
     "lei": "969500ULPB59U51BG334",
     "authority": "AMF",
@@ -3937,7 +4009,7 @@
     ]
   },
   {
-    "id": 249,
+    "id": 254,
     "name": "FLOWDESK EUROPE SAS",
     "lei": "984500AB011S3AEF6706",
     "authority": "AMF",
@@ -3955,7 +4027,7 @@
     ]
   },
   {
-    "id": 250,
+    "id": 255,
     "name": "APLO SAS",
     "lei": "969500YKHZ31GZ7AAU02",
     "authority": "AMF",
@@ -3973,7 +4045,7 @@
     ]
   },
   {
-    "id": 251,
+    "id": 256,
     "name": "ICEBLOCK SAS",
     "lei": "9695005CVRZDK63ZST85",
     "authority": "AMF",
@@ -3989,7 +4061,7 @@
     ]
   },
   {
-    "id": 252,
+    "id": 257,
     "name": "MEREAU FINANCE SAS",
     "lei": "969500USEY22T9ZZRQ98",
     "authority": "AMF",
@@ -4004,7 +4076,7 @@
     ]
   },
   {
-    "id": 253,
+    "id": 258,
     "name": "FINARY SAS",
     "lei": "969500RQH18PU24DM081",
     "authority": "AMF",
@@ -4020,7 +4092,7 @@
     ]
   },
   {
-    "id": 254,
+    "id": 259,
     "name": "WOORTON SAS",
     "lei": "213800RF9FDNJ92AE175",
     "authority": "AMF",
@@ -4036,7 +4108,7 @@
     ]
   },
   {
-    "id": 255,
+    "id": 260,
     "name": "BLOCKCHAIN PROCESS SECURITY (B.P.S.) SAS",
     "lei": "9695000VFDEG5Z4JIY48",
     "authority": "AMF",
@@ -4055,7 +4127,7 @@
     ]
   },
   {
-    "id": 256,
+    "id": 261,
     "name": "SHARES FINANCIAL ASSETS SAS",
     "lei": "9695001LQMTTVPIIQI05",
     "authority": "AMF",
@@ -4071,7 +4143,7 @@
     ]
   },
   {
-    "id": 257,
+    "id": 262,
     "name": "REGULAR FINANCE SAS",
     "lei": "969500Y5SNO2WBYDB059",
     "authority": "AMF",
@@ -4089,7 +4161,7 @@
     ]
   },
   {
-    "id": 258,
+    "id": 263,
     "name": "BCASH SOCIETE ANONYME",
     "lei": "984500C5A9YK55041179",
     "authority": "HCMC",
@@ -4103,7 +4175,7 @@
     ]
   },
   {
-    "id": 259,
+    "id": 264,
     "name": "XENIOS BLOCKCHAIN GROUP S.A.",
     "lei": "2138009N1SHZPPM84705",
     "authority": "HCMC",
@@ -4117,7 +4189,7 @@
     ]
   },
   {
-    "id": 260,
+    "id": 265,
     "name": "CAPITAL WALLET GREECE S.A.",
     "lei": "213800VHQNZ72RU8CW51",
     "authority": "HCMC",
@@ -4136,7 +4208,7 @@
     ]
   },
   {
-    "id": 261,
+    "id": 266,
     "name": "PIRAEUS BANK Société Anonyme (S.A.)",
     "lei": "213800OYHR1MPQ5VJL60",
     "authority": "Bank of Greece",
@@ -4153,7 +4225,7 @@
     ]
   },
   {
-    "id": 262,
+    "id": 267,
     "name": "ELECTROCOIN Ltd for services",
     "lei": "747800R015JVW1T4WZ71",
     "authority": "HANFA",
@@ -4169,7 +4241,7 @@
     ]
   },
   {
-    "id": 263,
+    "id": 268,
     "name": "WHITE TECH Limited liability company for services",
     "lei": "254900S52YR70F0BK713",
     "authority": "HANFA",
@@ -4186,7 +4258,7 @@
     ]
   },
   {
-    "id": 264,
+    "id": 269,
     "name": "DIGITAL ASSETS Limited liability company for intermediation and services",
     "lei": "984500NB7D12BC5B4A79",
     "authority": "HANFA",
@@ -4205,7 +4277,7 @@
     ]
   },
   {
-    "id": 265,
+    "id": 270,
     "name": "Bitblock Ltd. for Services",
     "lei": "9845006A6CAABE4C0347",
     "authority": "HANFA",
@@ -4219,7 +4291,7 @@
     ]
   },
   {
-    "id": 266,
+    "id": 271,
     "name": "IN KAPITAL limited liability company for trade and services",
     "lei": "747800O0P6DFI8RSKT10",
     "authority": "HANFA",
@@ -4233,7 +4305,7 @@
     ]
   },
   {
-    "id": 267,
+    "id": 272,
     "name": "Hrvatska poštanska banka d.d.",
     "lei": "529900D5G4V6THXC5P79",
     "authority": "Croatian National Bank",
@@ -4247,7 +4319,7 @@
     ]
   },
   {
-    "id": 268,
+    "id": 273,
     "name": "Tiwala Solutions Korlátolt Felelősségű Társaság",
     "lei": "984500B702FE8F637752",
     "authority": "MNB",
@@ -4266,7 +4338,7 @@
     ]
   },
   {
-    "id": 269,
+    "id": 274,
     "name": "Payward Global Solutions Limited",
     "lei": "9845003D98SCC2851458",
     "authority": "CBI",
@@ -4280,7 +4352,7 @@
     ]
   },
   {
-    "id": 270,
+    "id": 275,
     "name": "Payward Europe Solutions Limited",
     "lei": "254900641D8KNHUZYX24",
     "authority": "CBI",
@@ -4301,7 +4373,7 @@
     ]
   },
   {
-    "id": 271,
+    "id": 276,
     "name": "Legend Financial Ireland Limited",
     "lei": "9845007FA1A8E1DE3989",
     "authority": "CBI",
@@ -4316,7 +4388,7 @@
     ]
   },
   {
-    "id": 272,
+    "id": 277,
     "name": "Push Virtual Assets Ireland Limited",
     "lei": "635400NEDOJDEJEQZQ77",
     "authority": "CBI",
@@ -4331,7 +4403,7 @@
     ]
   },
   {
-    "id": 273,
+    "id": 278,
     "name": "Ramp Swaps (Ireland) Limited",
     "lei": "",
     "authority": "CBI",
@@ -4345,7 +4417,7 @@
     ]
   },
   {
-    "id": 274,
+    "id": 279,
     "name": "Paysafe Payment Solutions Limited.",
     "lei": "213800QBQVHWRBHJTA89",
     "authority": "CBI",
@@ -4362,7 +4434,7 @@
     ]
   },
   {
-    "id": 275,
+    "id": 280,
     "name": "CoinJar Europe Limited",
     "lei": "98450066Q3A1G1A4T786",
     "authority": "CBI",
@@ -4379,7 +4451,7 @@
     ]
   },
   {
-    "id": 276,
+    "id": 281,
     "name": "Confirmo Limited",
     "lei": "984500F75CJ82D8B7D76",
     "authority": "CBI",
@@ -4395,7 +4467,7 @@
     ]
   },
   {
-    "id": 277,
+    "id": 282,
     "name": "Pionew Ireland Limited",
     "lei": "984500FD0NZ8949F4363",
     "authority": "CBI",
@@ -4412,7 +4484,7 @@
     ]
   },
   {
-    "id": 278,
+    "id": 283,
     "name": "StoneX Digital International Limited",
     "lei": "98450043FB90T6REA408",
     "authority": "CBI",
@@ -4431,7 +4503,7 @@
     ]
   },
   {
-    "id": 279,
+    "id": 284,
     "name": "Interactive Brokers Ireland Limited",
     "lei": "5493001B9LDFCQUY9273",
     "authority": "CBI",
@@ -4445,7 +4517,7 @@
     ]
   },
   {
-    "id": 280,
+    "id": 285,
     "name": "Virtu Financial Ireland Limited",
     "lei": "549300XG5LFGN1IGYC71",
     "authority": "CBI",
@@ -4460,7 +4532,7 @@
     ]
   },
   {
-    "id": 281,
+    "id": 286,
     "name": "Myntkaup ehf.",
     "lei": "636700BAJ82J2GWSP231",
     "authority": "Central Bank of Iceland",
@@ -4477,7 +4549,7 @@
     ]
   },
   {
-    "id": 282,
+    "id": 287,
     "name": "CHECKSIG S.R.L. SOCIETÀ BENEFIT",
     "lei": "8156006C715AAACC5D19",
     "authority": "CONSOB",
@@ -4495,7 +4567,7 @@
     ]
   },
   {
-    "id": 283,
+    "id": 288,
     "name": "OLLIV ITALIA S.R.L.",
     "lei": "81560042B094A85D8F89",
     "authority": "CONSOB",
@@ -4509,7 +4581,7 @@
     ]
   },
   {
-    "id": 284,
+    "id": 289,
     "name": "RIV-DIGITAL S.R.L.",
     "lei": "815600DCB0E8882D2314",
     "authority": "CONSOB",
@@ -4525,7 +4597,7 @@
     ]
   },
   {
-    "id": 285,
+    "id": 290,
     "name": "CONIO S.R.L.",
     "lei": "8945000EH59XYZHK0B92",
     "authority": "CONSOB",
@@ -4544,7 +4616,7 @@
     ]
   },
   {
-    "id": 286,
+    "id": 291,
     "name": "BANCA SELLA",
     "lei": "549300I7OIUB41P86L19",
     "authority": "CONSOB",
@@ -4559,7 +4631,7 @@
     ]
   },
   {
-    "id": 287,
+    "id": 292,
     "name": "CRYPTOSMART S.P.A.",
     "lei": "815600C7E86B02BBE483",
     "authority": "CONSOB",
@@ -4578,7 +4650,7 @@
     ]
   },
   {
-    "id": 288,
+    "id": 293,
     "name": "YOUNG PLATFORM S.P.A.",
     "lei": "815600F1E30AAB016171",
     "authority": "CONSOB",
@@ -4599,7 +4671,7 @@
     ]
   },
   {
-    "id": 289,
+    "id": 294,
     "name": "HODLIE S.R.L.",
     "lei": "9845006D4F5D2E5F8554",
     "authority": "CONSOB",
@@ -4614,7 +4686,7 @@
     ]
   },
   {
-    "id": 290,
+    "id": 295,
     "name": "HERCLE S.R.L.",
     "lei": "984500AEBA8A0HQ44988",
     "authority": "CONSOB",
@@ -4631,7 +4703,7 @@
     ]
   },
   {
-    "id": 291,
+    "id": 296,
     "name": "YOUHODLER ITALY S.R.L.",
     "lei": "894500I5LYET12OFII30",
     "authority": "CONSOB",
@@ -4649,7 +4721,7 @@
     ]
   },
   {
-    "id": 292,
+    "id": 297,
     "name": "ZEUS Anstalt für Vermögensverwaltung",
     "lei": "529900QH6TWSXWH0XM44",
     "authority": "FMA",
@@ -4663,7 +4735,7 @@
     ]
   },
   {
-    "id": 293,
+    "id": 298,
     "name": "LGT Bank AG",
     "lei": "7KDSOB6Z0X4S67TMX170",
     "authority": "FMA",
@@ -4680,7 +4752,7 @@
     ]
   },
   {
-    "id": 294,
+    "id": 299,
     "name": "Bank Frick AG",
     "lei": "529900RQOBT3ZJMDRK43",
     "authority": "FMA",
@@ -4696,7 +4768,7 @@
     ]
   },
   {
-    "id": 295,
+    "id": 300,
     "name": "Wyden Capital AG",
     "lei": "391200DN4V2D0IBP3S36",
     "authority": "FMA",
@@ -4710,7 +4782,7 @@
     ]
   },
   {
-    "id": 296,
+    "id": 301,
     "name": "Celsion Bank AG",
     "lei": "529900QHHMJYY9QSAC33",
     "authority": "FMA",
@@ -4727,7 +4799,7 @@
     ]
   },
   {
-    "id": 297,
+    "id": 302,
     "name": "RULEMATCH Europe AG",
     "lei": "529900PEBGKH34UTD845",
     "authority": "FMA",
@@ -4743,7 +4815,7 @@
     ]
   },
   {
-    "id": 298,
+    "id": 303,
     "name": "Floin AG",
     "lei": "391200Z1YA45VPMIGP98",
     "authority": "FMA",
@@ -4761,7 +4833,7 @@
     ]
   },
   {
-    "id": 299,
+    "id": 304,
     "name": "Bitcoin Suisse (Europe) AG",
     "lei": "5067009TZLDD94Q3W662",
     "authority": "FMA",
@@ -4780,7 +4852,7 @@
     ]
   },
   {
-    "id": 300,
+    "id": 305,
     "name": "Sygnum Europe AG",
     "lei": "506700NPCDRP5LN89R92",
     "authority": "FMA",
@@ -4797,7 +4869,7 @@
     ]
   },
   {
-    "id": 301,
+    "id": 306,
     "name": "SMART VALOR AG",
     "lei": "254900S56908SP1E8O53",
     "authority": "FMA",
@@ -4815,7 +4887,7 @@
     ]
   },
   {
-    "id": 302,
+    "id": 307,
     "name": "Kaiser Partner Privatbank AG",
     "lei": "529900DPOQPLDSF3R482",
     "authority": "FMA",
@@ -4832,7 +4904,7 @@
     ]
   },
   {
-    "id": 303,
+    "id": 308,
     "name": "Paymonade AG",
     "lei": "529900AAZRC5LYVR7134",
     "authority": "FMA",
@@ -4847,7 +4919,7 @@
     ]
   },
   {
-    "id": 304,
+    "id": 309,
     "name": "Robinhood Europe, UAB",
     "lei": "254900GTP4UXQO1UMI36",
     "authority": "LSC",
@@ -4864,7 +4936,7 @@
     ]
   },
   {
-    "id": 305,
+    "id": 310,
     "name": "UAB \"Decentralized\"",
     "lei": "6488907MV9XAA08E4E40",
     "authority": "LSC",
@@ -4881,7 +4953,7 @@
     ]
   },
   {
-    "id": 306,
+    "id": 311,
     "name": "Nuvei Liquidity UAB",
     "lei": "894500IY99QLL9M0SR28",
     "authority": "LSC",
@@ -4898,7 +4970,7 @@
     ]
   },
   {
-    "id": 307,
+    "id": 312,
     "name": "UAB Micar assets",
     "lei": "894500R6HJP62BZX4M89",
     "authority": "LSC",
@@ -4917,7 +4989,7 @@
     ]
   },
   {
-    "id": 308,
+    "id": 313,
     "name": "Newrails, UAB",
     "lei": "875500ONK4E5XGIP7O24",
     "authority": "LSC",
@@ -4932,7 +5004,7 @@
     ]
   },
   {
-    "id": 309,
+    "id": 314,
     "name": "UAB BLUE EMI LT",
     "lei": "254900XFMACGD0L7AI73",
     "authority": "LSC",
@@ -4946,7 +5018,7 @@
     ]
   },
   {
-    "id": 310,
+    "id": 315,
     "name": "UAB DriveWealth Europe",
     "lei": "894500HTR904ROVYPH84",
     "authority": "LSC",
@@ -4962,7 +5034,7 @@
     ]
   },
   {
-    "id": 311,
+    "id": 316,
     "name": "Clearstream Banking S.A.",
     "lei": "549300OL514RA0SXJJ44",
     "authority": "CSSF",
@@ -4976,7 +5048,7 @@
     ]
   },
   {
-    "id": 312,
+    "id": 317,
     "name": "Bitstamp Europe S.A.",
     "lei": "549300XIBGTJ0PLIEO72",
     "authority": "CSSF",
@@ -4996,7 +5068,7 @@
     ]
   },
   {
-    "id": 313,
+    "id": 318,
     "name": "Coinbase Luxembourg S.A.",
     "lei": "984500F14CA4571AAC11",
     "authority": "CSSF",
@@ -5016,7 +5088,7 @@
     ]
   },
   {
-    "id": 314,
+    "id": 319,
     "name": "Zodia Custody (Europe) S.A.",
     "lei": "213800K35A9YPYDQKB81",
     "authority": "CSSF",
@@ -5031,7 +5103,7 @@
     ]
   },
   {
-    "id": 315,
+    "id": 320,
     "name": "Banking Circle S.A.",
     "lei": "213800W1NGBLERUS6M39",
     "authority": "CSSF",
@@ -5047,7 +5119,7 @@
     ]
   },
   {
-    "id": 316,
+    "id": 321,
     "name": "Swissquote Bank Europe SA",
     "lei": "549300M2IHOB9P5WE714",
     "authority": "CSSF",
@@ -5063,7 +5135,7 @@
     ]
   },
   {
-    "id": 317,
+    "id": 322,
     "name": "B2C2 Europe Sarl",
     "lei": "969500OA6NVZB5BXAB29",
     "authority": "CSSF",
@@ -5079,7 +5151,7 @@
     ]
   },
   {
-    "id": 318,
+    "id": 323,
     "name": "STOKR S.A.",
     "lei": "984500BA521C5EMR1D63",
     "authority": "CSSF",
@@ -5094,7 +5166,7 @@
     ]
   },
   {
-    "id": 319,
+    "id": 324,
     "name": "Standard Chartered Luxembourg S.A.",
     "lei": "213800HAR45C9K18O294",
     "authority": "CSSF",
@@ -5109,7 +5181,7 @@
     ]
   },
   {
-    "id": 320,
+    "id": 325,
     "name": "bitFlyer EUROPE S.A.",
     "lei": "984500D4465EFA89EF38",
     "authority": "CSSF",
@@ -5127,7 +5199,7 @@
     ]
   },
   {
-    "id": 321,
+    "id": 326,
     "name": "Bridge Building S.A.",
     "lei": "254900MVWQXMF77YZP65",
     "authority": "CSSF",
@@ -5145,7 +5217,7 @@
     ]
   },
   {
-    "id": 322,
+    "id": 327,
     "name": "CPS Europe S.A.",
     "lei": "984500CFB88366E9B834",
     "authority": "CSSF",
@@ -5163,7 +5235,7 @@
     ]
   },
   {
-    "id": 323,
+    "id": 328,
     "name": "Ripple Payments Europe S.A.",
     "lei": "2549000KEHDV2LWRRZ45",
     "authority": "CSSF",
@@ -5179,7 +5251,7 @@
     ]
   },
   {
-    "id": 324,
+    "id": 329,
     "name": "BlockBen SIA",
     "lei": "254900BBV7FA7LUG5913",
     "authority": "Latvijas Banka",
@@ -5197,7 +5269,7 @@
     ]
   },
   {
-    "id": 325,
+    "id": 330,
     "name": "Nexdesk SIA",
     "lei": "894500ISUYBQF9I7BE66",
     "authority": "Latvijas Banka",
@@ -5213,7 +5285,7 @@
     ]
   },
   {
-    "id": 326,
+    "id": 331,
     "name": "SIA \"Paybis Europe\"",
     "lei": "259400LUESNGU5XM2J49",
     "authority": "Latvijas Banka",
@@ -5232,7 +5304,7 @@
     ]
   },
   {
-    "id": 327,
+    "id": 332,
     "name": "Neverless SIA",
     "lei": "9845008O5EQ5A4B63R72",
     "authority": "Latvijas Banka",
@@ -5250,7 +5322,7 @@
     ]
   },
   {
-    "id": 328,
+    "id": 333,
     "name": "\"Trek Technologies\" SIA",
     "lei": "6488C2PNI17093U2YA18",
     "authority": "Latvijas Banka",
@@ -5268,7 +5340,7 @@
     ]
   },
   {
-    "id": 329,
+    "id": 334,
     "name": "AS TWINO Investments",
     "lei": "984500856AF4DF5FAT57",
     "authority": "Latvijas Banka",
@@ -5285,7 +5357,7 @@
     ]
   },
   {
-    "id": 330,
+    "id": 335,
     "name": "SIA AlphaRoute",
     "lei": "259400JCJJ78A4ZCXP93",
     "authority": "Latvijas Banka",
@@ -5304,7 +5376,7 @@
     ]
   },
   {
-    "id": 331,
+    "id": 336,
     "name": "Hodleris SIA",
     "lei": "648812ZREA1B126B8G06",
     "authority": "Latvijas Banka",
@@ -5321,7 +5393,7 @@
     ]
   },
   {
-    "id": 332,
+    "id": 337,
     "name": "Bleap SIA",
     "lei": "2549005P20R5UTQWNB80",
     "authority": "Latvijas Banka",
@@ -5336,7 +5408,7 @@
     ]
   },
   {
-    "id": 333,
+    "id": 338,
     "name": "Nodu Digital, SIA",
     "lei": "98450065E59FDCD93R40",
     "authority": "Latvijas Banka",
@@ -5351,7 +5423,7 @@
     ]
   },
   {
-    "id": 334,
+    "id": 339,
     "name": "Atrya Technologies SIA",
     "lei": "648800CZ0UN5M4WVZ402",
     "authority": "Latvijas Banka",
@@ -5366,7 +5438,7 @@
     ]
   },
   {
-    "id": 335,
+    "id": 340,
     "name": "Noah LV SIA",
     "lei": "984500F4C47H19274320",
     "authority": "Latvijas Banka",
@@ -5383,7 +5455,7 @@
     ]
   },
   {
-    "id": 336,
+    "id": 341,
     "name": "OKX Europe Limited",
     "lei": "54930069NLWEIGLHXU42",
     "authority": "MFSA",
@@ -5405,7 +5477,7 @@
     ]
   },
   {
-    "id": 337,
+    "id": 342,
     "name": "BP23 CA Limited",
     "lei": "984500DEID7B03J77118",
     "authority": "MFSA",
@@ -5424,7 +5496,7 @@
     ]
   },
   {
-    "id": 338,
+    "id": 343,
     "name": "Foris DAX MT Limited",
     "lei": "2549005CVR5HH70FDO07",
     "authority": "MFSA",
@@ -5443,7 +5515,7 @@
     ]
   },
   {
-    "id": 339,
+    "id": 344,
     "name": "Zillion Bits Limited",
     "lei": "254900FESD7AF56FOQ37",
     "authority": "MFSA",
@@ -5464,7 +5536,7 @@
     ]
   },
   {
-    "id": 340,
+    "id": 345,
     "name": "Altarius Asset Management Limited",
     "lei": "5299000X84JRI8MS7D35",
     "authority": "MFSA",
@@ -5479,7 +5551,7 @@
     ]
   },
   {
-    "id": 341,
+    "id": 346,
     "name": "Gemini Intergalactic EU Ltd",
     "lei": "2138002QAMX8PPKSO715",
     "authority": "MFSA",
@@ -5499,7 +5571,7 @@
     ]
   },
   {
-    "id": 342,
+    "id": 347,
     "name": "Socios Europe Services Limited",
     "lei": "984500EBA2E9980CDD80",
     "authority": "MFSA",
@@ -5517,7 +5589,7 @@
     ]
   },
   {
-    "id": 343,
+    "id": 348,
     "name": "Gate Technology Limited",
     "lei": "984500D6A0F945BB5A15",
     "authority": "MFSA",
@@ -5536,7 +5608,7 @@
     ]
   },
   {
-    "id": 344,
+    "id": 349,
     "name": "Blockchain.com Operations (Malta) Limited",
     "lei": "254900GDCT8070R2VV26",
     "authority": "MFSA",
@@ -5554,7 +5626,7 @@
     ]
   },
   {
-    "id": 345,
+    "id": 350,
     "name": "Payhound Limited",
     "lei": "9845001DD90AF543DC90",
     "authority": "MFSA",
@@ -5572,7 +5644,7 @@
     ]
   },
   {
-    "id": 346,
+    "id": 351,
     "name": "Damex Digital LTD",
     "lei": "9845008E8QA4CCFE5F68",
     "authority": "MFSA",
@@ -5590,7 +5662,7 @@
     ]
   },
   {
-    "id": 347,
+    "id": 352,
     "name": "System Pay Services (Malta) Limited",
     "lei": "984500640Z8ADE893D04",
     "authority": "MFSA",
@@ -5608,7 +5680,7 @@
     ]
   },
   {
-    "id": 348,
+    "id": 353,
     "name": "Calamatta Cuschieri Investment Services Limited",
     "lei": "391200EKTIW0OR813R66",
     "authority": "MFSA",
@@ -5623,7 +5695,7 @@
     ]
   },
   {
-    "id": 349,
+    "id": 354,
     "name": "Olmipay Limited",
     "lei": "984500F9M4XF7C5E5E25",
     "authority": "MFSA",
@@ -5641,7 +5713,7 @@
     ]
   },
   {
-    "id": 350,
+    "id": 355,
     "name": "Stable Mint Ltd.",
     "lei": "984500A64C0EA64BC554",
     "authority": "MFSA",
@@ -5656,7 +5728,7 @@
     ]
   },
   {
-    "id": 351,
+    "id": 356,
     "name": "OP Digital Services Limited",
     "lei": "213800ZWEHNKOCS3AC78",
     "authority": "MFSA",
@@ -5674,7 +5746,7 @@
     ]
   },
   {
-    "id": 352,
+    "id": 357,
     "name": "Zap (Strike) Europe Limited",
     "lei": "984500457TABOA3BZ224",
     "authority": "MFSA",
@@ -5691,7 +5763,7 @@
     ]
   },
   {
-    "id": 353,
+    "id": 358,
     "name": "Legion Malta Limited",
     "lei": "254900OPT54E6SDS6P25",
     "authority": "MFSA",
@@ -5708,7 +5780,7 @@
     ]
   },
   {
-    "id": 354,
+    "id": 359,
     "name": "FalconX Limited",
     "lei": "984500F6A0762F9LA923",
     "authority": "MFSA",
@@ -5726,7 +5798,7 @@
     ]
   },
   {
-    "id": 355,
+    "id": 360,
     "name": "CF Technologies Ltd",
     "lei": "98450091A6D61FB36406",
     "authority": "MFSA",
@@ -5743,7 +5815,7 @@
     ]
   },
   {
-    "id": 356,
+    "id": 361,
     "name": "Everest Network Limited",
     "lei": "984500C3A855AC77FE74",
     "authority": "MFSA",
@@ -5761,7 +5833,7 @@
     ]
   },
   {
-    "id": 357,
+    "id": 362,
     "name": "Bequant Pro Limited",
     "lei": "213800Y834JOMU87Z285",
     "authority": "MFSA",
@@ -5778,7 +5850,7 @@
     ]
   },
   {
-    "id": 358,
+    "id": 363,
     "name": "VS Digital Europe Ltd.",
     "lei": "984500G55775959B9C37",
     "authority": "MFSA",
@@ -5796,7 +5868,7 @@
     ]
   },
   {
-    "id": 359,
+    "id": 364,
     "name": "Sparkasse Bank Malta Plc",
     "lei": "21380099RT73NFBYS559",
     "authority": "MFSA",
@@ -5812,7 +5884,7 @@
     ]
   },
   {
-    "id": 360,
+    "id": 365,
     "name": "MoonPay Europe B.V.",
     "lei": "254900KXWAZ3B1340G26",
     "authority": "AFM",
@@ -5828,7 +5900,7 @@
     ]
   },
   {
-    "id": 361,
+    "id": 366,
     "name": "BitStaete B.V.",
     "lei": "7245009PN18D4I1TKJ50",
     "authority": "AFM",
@@ -5843,7 +5915,7 @@
     ]
   },
   {
-    "id": 362,
+    "id": 367,
     "name": "Zebedee Europe B.V.",
     "lei": "724500B2I1LR33CAWG54",
     "authority": "AFM",
@@ -5859,7 +5931,7 @@
     ]
   },
   {
-    "id": 363,
+    "id": 368,
     "name": "Hidden Road Partners CIV NL B.V.",
     "lei": "549300OOZDNZ3F2XJW21",
     "authority": "AFM",
@@ -5875,7 +5947,7 @@
     ]
   },
   {
-    "id": 364,
+    "id": 369,
     "name": "AvianLabs Netherlands B.V.",
     "lei": "894500KQLQQYOD1PPX55",
     "authority": "AFM",
@@ -5891,7 +5963,7 @@
     ]
   },
   {
-    "id": 365,
+    "id": 370,
     "name": "Vivid Money B.V.",
     "lei": "7245009PWS7YLG3JPF78",
     "authority": "AFM",
@@ -5906,7 +5978,7 @@
     ]
   },
   {
-    "id": 366,
+    "id": 371,
     "name": "One Trading Exchange B.V.",
     "lei": "984500AA963ED2BA8460",
     "authority": "AFM",
@@ -5921,7 +5993,7 @@
     ]
   },
   {
-    "id": 367,
+    "id": 372,
     "name": "Acheron Europe B.V.",
     "lei": "699400TPXCI7R4A0NG65",
     "authority": "AFM",
@@ -5939,7 +6011,7 @@
     ]
   },
   {
-    "id": 368,
+    "id": 373,
     "name": "BTC Direct Europe B.V.",
     "lei": "724500C4D3LQAKCEZ198",
     "authority": "AFM",
@@ -5955,7 +6027,7 @@
     ]
   },
   {
-    "id": 369,
+    "id": 374,
     "name": "Bitvavo B.V.",
     "lei": "724500MX2WBKDJP9HE56",
     "authority": "AFM",
@@ -5971,7 +6043,7 @@
     ]
   },
   {
-    "id": 370,
+    "id": 375,
     "name": "Amdax B.V.",
     "lei": "724500T7PFN30PF3ZQ87",
     "authority": "AFM",
@@ -5989,7 +6061,7 @@
     ]
   },
   {
-    "id": 371,
+    "id": 376,
     "name": "Finst B.V.",
     "lei": "724500UI8UD7HKGVJX65",
     "authority": "AFM",
@@ -6006,7 +6078,7 @@
     ]
   },
   {
-    "id": 372,
+    "id": 377,
     "name": "Decubate B.V.",
     "lei": "894500ZVOL3A9LO8LN34",
     "authority": "AFM",
@@ -6023,7 +6095,7 @@
     ]
   },
   {
-    "id": 373,
+    "id": 378,
     "name": "Fiat Republic Netherlands B.V.",
     "lei": "724500GVWT7QULV8CR59",
     "authority": "AFM",
@@ -6038,7 +6110,7 @@
     ]
   },
   {
-    "id": 374,
+    "id": 379,
     "name": "BLOX B.V.",
     "lei": "724500Z8JCXSX3351I94",
     "authority": "AFM",
@@ -6054,7 +6126,7 @@
     ]
   },
   {
-    "id": 375,
+    "id": 380,
     "name": "EU Internet Ventures B.V.",
     "lei": "",
     "authority": "AFM",
@@ -6070,7 +6142,7 @@
     ]
   },
   {
-    "id": 376,
+    "id": 381,
     "name": "zerohash europe B.V.",
     "lei": "724500G7QSOMFR1GQA47",
     "authority": "AFM",
@@ -6088,7 +6160,7 @@
     ]
   },
   {
-    "id": 377,
+    "id": 382,
     "name": "Coinmerce B.V.",
     "lei": "724500DMUDFJZNYNEF35",
     "authority": "AFM",
@@ -6105,7 +6177,7 @@
     ]
   },
   {
-    "id": 378,
+    "id": 383,
     "name": "Bitmymoney B.V.",
     "lei": "724500H1WRSMD7CAS549",
     "authority": "AFM",
@@ -6122,7 +6194,7 @@
     ]
   },
   {
-    "id": 379,
+    "id": 384,
     "name": "Bitonic B.V.",
     "lei": "7245001BEJ6U6AUU1S58",
     "authority": "AFM",
@@ -6139,7 +6211,7 @@
     ]
   },
   {
-    "id": 380,
+    "id": 385,
     "name": "Blockrise Capital B.V.",
     "lei": "724500J6RZI9SE1AAP41",
     "authority": "AFM",
@@ -6156,7 +6228,7 @@
     ]
   },
   {
-    "id": 381,
+    "id": 386,
     "name": "Monflo B.V.",
     "lei": "724500BUG93MDFGYQG03",
     "authority": "AFM",
@@ -6172,7 +6244,7 @@
     ]
   },
   {
-    "id": 382,
+    "id": 387,
     "name": "WEB3 Technology B.V.",
     "lei": "724500YJVIN0Q94ZZG58",
     "authority": "AFM",
@@ -6189,7 +6261,7 @@
     ]
   },
   {
-    "id": 383,
+    "id": 388,
     "name": "D2X Group N.V.",
     "lei": "7245002DD3GNFXPGPP93",
     "authority": "AFM",
@@ -6203,7 +6275,7 @@
     ]
   },
   {
-    "id": 384,
+    "id": 389,
     "name": "ClearBank Europe N.V.",
     "lei": "724500EAW1MTCM9M1X68",
     "authority": "AFM",
@@ -6219,7 +6291,7 @@
     ]
   },
   {
-    "id": 385,
+    "id": 390,
     "name": "Change Securities B.V.",
     "lei": "7245009PUAT6U71IXZ51",
     "authority": "AFM",
@@ -6235,7 +6307,7 @@
     ]
   },
   {
-    "id": 386,
+    "id": 391,
     "name": "Digital Currency Services B.V.",
     "lei": "724500QZRWKCU8D2L569",
     "authority": "AFM",
@@ -6251,7 +6323,7 @@
     ]
   },
   {
-    "id": 387,
+    "id": 392,
     "name": "Webull Securities (Europe) B.V.",
     "lei": "894500CUU8Y0ZBG8DX95",
     "authority": "AFM",
@@ -6266,7 +6338,7 @@
     ]
   },
   {
-    "id": 388,
+    "id": 393,
     "name": "BitPay B.V.",
     "lei": "724500F2THLY5MHEIM78",
     "authority": "AFM",
@@ -6281,7 +6353,23 @@
     ]
   },
   {
-    "id": 389,
+    "id": 394,
+    "name": "Altery Connect EU B.V.",
+    "lei": "984500503M8DF9A49333",
+    "authority": "AFM",
+    "memberState": "Netherlands",
+    "services": [
+      "exchange funds",
+      "exchange crypto",
+      "transfer"
+    ],
+    "serviceCodeRaw": "(c) exchange of crypto-assets for funds\n(d) exchange of crypto-assets for other crypto-assets\n(j) providing transfer services for crypto-assets on behalf of clients",
+    "websites": [
+      "https://www.altery.com/"
+    ]
+  },
+  {
+    "id": 395,
     "name": "AK JENSEN NORWAY AS",
     "lei": "213800P6PW4AOVYZ8K05",
     "authority": "NFSA",
@@ -6296,7 +6384,7 @@
     ]
   },
   {
-    "id": 390,
+    "id": 396,
     "name": "TÝR MARKETS AS",
     "lei": "984500678DAPX7H3BC86",
     "authority": "NFSA",
@@ -6313,7 +6401,7 @@
     ]
   },
   {
-    "id": 391,
+    "id": 397,
     "name": "FIRI AS",
     "lei": "9845003B8462B18FHE35",
     "authority": "NFSA",
@@ -6332,7 +6420,7 @@
     ]
   },
   {
-    "id": 392,
+    "id": 398,
     "name": "K33 MARKETS as",
     "lei": "6367008S3JL8VVP6T689",
     "authority": "NFSA",
@@ -6348,7 +6436,7 @@
     ]
   },
   {
-    "id": 393,
+    "id": 399,
     "name": "BARE BITCOIN AS",
     "lei": "636700PFX3CY9R033H73",
     "authority": "NFSA",
@@ -6364,7 +6452,7 @@
     ]
   },
   {
-    "id": 394,
+    "id": 400,
     "name": "NORWEGIAN BLOCK EXCHANGE AS",
     "lei": "5493004WNVZP9EMYI834",
     "authority": "NFSA",
@@ -6384,7 +6472,7 @@
     ]
   },
   {
-    "id": 395,
+    "id": 401,
     "name": "Bison Bank, S.A.",
     "lei": "549300V4H4USWZUCE073",
     "authority": "Banco de Portugal",
@@ -6405,7 +6493,7 @@
     ]
   },
   {
-    "id": 396,
+    "id": 402,
     "name": "Uphold Digital Assets Europe, Unipessoal Lda",
     "lei": "254900QWGNL1STBZDC19",
     "authority": "Banco de Portugal",
@@ -6422,7 +6510,24 @@
     ]
   },
   {
-    "id": 397,
+    "id": 403,
+    "name": "ILIRIKA borzno posredniška hiša d.d.",
+    "lei": "529900OSVFQK3XISEQ85",
+    "authority": "ATVP",
+    "memberState": "Slovenia",
+    "services": [
+      "custody",
+      "execution",
+      "RTO",
+      "portfolio mgmt"
+    ],
+    "serviceCodeRaw": "a. providing custody and administration of crypto-assets on behalf of clients|e. execution of orders for crypto-assets on behalf of clients|g. reception and transmission of orders for crypto-assets on behalf of clients|i. providing portfolio management on crypto-assets",
+    "websites": [
+      "https://www.ilirika.si/"
+    ]
+  },
+  {
+    "id": 404,
     "name": "INCREMENTUM poslovne storitve d.o.o.",
     "lei": "485100UM87L7ILR4L484",
     "authority": "ATVP",
@@ -6438,7 +6543,7 @@
     ]
   },
   {
-    "id": 398,
+    "id": 405,
     "name": "Orcabay finančne storitve d.o.o.",
     "lei": "485100OLL2HA92JDWC71",
     "authority": "ATVP",
@@ -6453,7 +6558,7 @@
     ]
   },
   {
-    "id": 399,
+    "id": 406,
     "name": "GateHub Exchange družba za izvajanje storitev v zvezi s kriptosredstvi d.o.o.",
     "lei": "485100FKB79GMCXY4P55",
     "authority": "ATVP",
@@ -6470,7 +6575,7 @@
     ]
   },
   {
-    "id": 400,
+    "id": 407,
     "name": "ICONOMI EUROPE, borznoposredniška družba, d.o.o.",
     "lei": "485100CIMEOMSMFT8G48",
     "authority": "ATVP",
@@ -6488,24 +6593,7 @@
     ]
   },
   {
-    "id": 401,
-    "name": "Uphold Digital Assets Europe, Unipessoal Lda",
-    "lei": "254900QWGNL1STBZDC19",
-    "authority": "Banco de Portugal",
-    "memberState": "Portugal",
-    "services": [
-      "custody",
-      "exchange funds",
-      "exchange crypto",
-      "transfer"
-    ],
-    "serviceCodeRaw": "a. providing custody and administration of crypto-assets on behalf of clients  | c. exchange of crypto-assets for funds | d. exchange of crypto-assets for other crypto-assets|j. providing transfer services for crypto-assets on behalf of clients",
-    "websites": [
-      "http://uphold.com/"
-    ]
-  },
-  {
-    "id": 402,
+    "id": 408,
     "name": "Safello AB",
     "lei": "894500QKMN1PCG2V7U40",
     "authority": "Finansinspektionen",
@@ -6524,7 +6612,7 @@
     ]
   },
   {
-    "id": 403,
+    "id": 409,
     "name": "Fintegence, s.r.o.",
     "lei": "097900CAKA0000272448",
     "authority": "NBS",
@@ -6541,7 +6629,7 @@
     ]
   },
   {
-    "id": 404,
+    "id": 410,
     "name": "FINTECH SK s. r. o.",
     "lei": "31570000GC0U68O6PA08",
     "authority": "NBS",
@@ -6559,7 +6647,7 @@
     ]
   },
   {
-    "id": 405,
+    "id": 411,
     "name": "FUMBI, s.r.o.",
     "lei": "097900CAKA0000269926",
     "authority": "NBS",
@@ -6578,7 +6666,7 @@
     ]
   },
   {
-    "id": 406,
+    "id": 412,
     "name": "Madison Six j. s. a.",
     "lei": "097900CAKA0000249459",
     "authority": "NBS",
@@ -6598,7 +6686,7 @@
     ]
   },
   {
-    "id": 407,
+    "id": 413,
     "name": "Firefish Europe s.r.o.",
     "lei": "9845004E55FCFA069549",
     "authority": "NBS",
@@ -6615,7 +6703,7 @@
     ]
   },
   {
-    "id": 408,
+    "id": 414,
     "name": "Okazio s.r.o.",
     "lei": "097900CAKA0000233454",
     "authority": "NBS",
@@ -6633,7 +6721,7 @@
     ]
   },
   {
-    "id": 409,
+    "id": 415,
     "name": "Tatra banka, a.s.",
     "lei": "3157002JBFAI478MD587",
     "authority": "NBS",
