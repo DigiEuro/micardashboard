@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-12-04",
+    "timestamp": "2026-12-04T19:56:35.476Z",
+    "changes": {
+      "casps": {
+        "added": [
+          "Bifinance EOOD (Bulgaria)",
+          "Raiffeisenbank Schwabmünchen-Stauden eG (Germany)",
+          "Volksbank Möckmühl eG (Germany)",
+          "Volksbank Raiffeisenbank Nordoberpfalz eG (Germany)",
+          "Pluto.markets Fondsmæglerselskab A/S (Denmark)",
+          "VENGA EUROPE S.L. (Spain)",
+          "BIT BASE S.L. (Spain)",
+          "STACKINSAT SAS (France)",
+          "Depa LV SIA (Latvia)",
+          "VAAC Technology B.V. (Netherlands)"
+        ],
+        "removed": [
+          "VENGA EUROPE, S.L. (Spain)",
+          "WEB3 Technology B.V. (Netherlands)"
+        ]
+      }
+    }
+  },
+  {
     "date": "2026-11-30",
     "timestamp": "2026-11-30T08:10:10.771Z",
     "changes": {
