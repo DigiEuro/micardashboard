@@ -4,7 +4,15 @@
     <title>DEA MiCAR Tracker - register updates</title>
     <link>https://micatracker.digital-euro-association.de/</link>
     <description>Additions and removals in the EMT, CASP, and non-compliant registers tracked by the DEA MiCAR Tracker.</description>
-    <lastBuildDate>Fri, 04 Dec 2026 19:56:35 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 02:48:33 GMT</lastBuildDate>
+    <item>
+      <title>MiCAR register update - 2026-12-11</title>
+      <link>https://micatracker.digital-euro-association.de/</link>
+      <guid isPermaLink="false">2026-12-11T02:48:33.956Z</guid>
+      <pubDate>Fri, 11 Dec 2026 02:48:33 GMT</pubDate>
+      <description>CASPs added: PEPPERSTONE EU LIMITED (Cyprus), Raiffeisenbank Main-Spessart eG (Germany), Volksbank Rhein-Lippe eG (Germany), Volksbank Thüringen Mitte eG (Germany), UAB Miqa (Lithuania), Hillgate Finance B.V. (Netherlands)
+Non-compliant entities added: Novaris Capital (Italy), Xrunpelyx (Italy), Flex Market Option (Italy)</description>
+    </item>
     <item>
       <title>MiCAR register update - 2026-12-04</title>
       <link>https://micatracker.digital-euro-association.de/</link>
@@ -158,14 +166,6 @@ CASPs removed: Altlift s.r.o. (Czechia), DIGITAL ASSETS Limited liability compa
       <description>EMT issuers added: Bridge Building S.A.
 CASPs added: Volksbank eG - Die Gestalterbank (Germany), VBU Volksbank im Unterland eG (Germany), VR-Bank Erding eG (Germany), MINOS GLOBAL S.L. (Spain), BASQUE PAY S.L. (Spain), FINTECH PAYMENTS PSC S.L. (Spain)
 CASPs removed: MINOS GLOBAL, S.L. (Spain), BASQUE PAY, S.L. (Spain), FINTECH PAYMENTS PSC, S.L. (Spain)</description>
-    </item>
-    <item>
-      <title>MiCAR register update - 2026-08-03</title>
-      <link>https://micatracker.digital-euro-association.de/</link>
-      <guid isPermaLink="false">2026-08-03T07:33:53.607Z</guid>
-      <pubDate>Mon, 03 Aug 2026 07:33:53 GMT</pubDate>
-      <description>CASPs added: SIA &quot;Paybis Europe&quot; (Latvia), &quot;Trek Technologies&quot; SIA (Latvia)
-CASPs removed: SIA Paybis Europe (Latvia), Trek Technologies SIA (Latvia)</description>
     </item>
   </channel>
 </rss>

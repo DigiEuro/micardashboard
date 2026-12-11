@@ -1986,6 +1986,37 @@
   },
   {
     "id": 190,
+    "entity": "Novaris Capital",
+    "country": "Italy",
+    "authority": "Commissione Nazionale per le Societa e la Borsa (CONSOB)",
+    "websites": [
+      "novaris-capitallimited.cfd"
+    ],
+    "isNew": false
+  },
+  {
+    "id": 191,
+    "entity": "Xrunpelyx",
+    "country": "Italy",
+    "authority": "Commissione Nazionale per le Societa e la Borsa (CONSOB)",
+    "websites": [
+      "xrunpelyx.it",
+      "xrunpelyx.com"
+    ],
+    "isNew": false
+  },
+  {
+    "id": 192,
+    "entity": "Flex Market Option",
+    "country": "Italy",
+    "authority": "Commissione Nazionale per le Societa e la Borsa (CONSOB)",
+    "websites": [
+      "www.flexmarketoption247.com"
+    ],
+    "isNew": false
+  },
+  {
+    "id": 193,
     "entity": "Tonwex",
     "country": "Lithuania",
     "authority": "Bank of Lithuania (LSC)",
@@ -1995,7 +2026,7 @@
     "isNew": false
   },
   {
-    "id": 191,
+    "id": 194,
     "entity": "Bnfex",
     "country": "Lithuania",
     "authority": "Bank of Lithuania (LSC)",
@@ -2005,7 +2036,7 @@
     "isNew": false
   },
   {
-    "id": 192,
+    "id": 195,
     "entity": "Swift Horizon",
     "country": "Lithuania",
     "authority": "Bank of Lithuania (LSC)",
@@ -2015,7 +2046,7 @@
     "isNew": false
   },
   {
-    "id": 193,
+    "id": 196,
     "entity": "Flipchain",
     "country": "Lithuania",
     "authority": "Bank of Lithuania (LSC)",
@@ -2025,7 +2056,7 @@
     "isNew": false
   },
   {
-    "id": 194,
+    "id": 197,
     "entity": "E-gates",
     "country": "Lithuania",
     "authority": "Bank of Lithuania (LSC)",
@@ -2035,7 +2066,7 @@
     "isNew": false
   },
   {
-    "id": 195,
+    "id": 198,
     "entity": "Sends Plus",
     "country": "Lithuania",
     "authority": "Bank of Lithuania (LSC)",
@@ -2045,7 +2076,7 @@
     "isNew": false
   },
   {
-    "id": 196,
+    "id": 199,
     "entity": "Bit.Store",
     "country": "Lithuania",
     "authority": "Bank of Lithuania (LSC)",
@@ -2055,7 +2086,7 @@
     "isNew": false
   },
   {
-    "id": 197,
+    "id": 200,
     "entity": "Veetrblox",
     "country": "Lithuania",
     "authority": "Bank of Lithuania (LSC)",
@@ -2065,7 +2096,7 @@
     "isNew": false
   },
   {
-    "id": 198,
+    "id": 201,
     "entity": "MultiExchange",
     "country": "Lithuania",
     "authority": "Bank of Lithuania (LSC)",
@@ -2075,7 +2106,7 @@
     "isNew": false
   },
   {
-    "id": 199,
+    "id": 202,
     "entity": "Sapion",
     "country": "Lithuania",
     "authority": "Bank of Lithuania (LSC)",
@@ -2085,7 +2116,7 @@
     "isNew": false
   },
   {
-    "id": 200,
+    "id": 203,
     "entity": "Coincierge",
     "country": "Lithuania",
     "authority": "Bank of Lithuania (LSC)",
@@ -2095,7 +2126,7 @@
     "isNew": false
   },
   {
-    "id": 201,
+    "id": 204,
     "entity": "Rize",
     "country": "Lithuania",
     "authority": "Bank of Lithuania (LSC)",
@@ -2105,7 +2136,7 @@
     "isNew": false
   },
   {
-    "id": 202,
+    "id": 205,
     "entity": "BitReadyPay",
     "country": "Lithuania",
     "authority": "Bank of Lithuania (LSC)",
@@ -2115,7 +2146,7 @@
     "isNew": false
   },
   {
-    "id": 203,
+    "id": 206,
     "entity": "Cryptoorange",
     "country": "Lithuania",
     "authority": "Bank of Lithuania (LSC)",
@@ -2125,7 +2156,7 @@
     "isNew": false
   },
   {
-    "id": 204,
+    "id": 207,
     "entity": "Fundfy",
     "country": "Lithuania",
     "authority": "Bank of Lithuania (LSC)",
@@ -2135,7 +2166,7 @@
     "isNew": false
   },
   {
-    "id": 205,
+    "id": 208,
     "entity": "Unich",
     "country": "Lithuania",
     "authority": "Bank of Lithuania (LSC)",
@@ -2145,7 +2176,7 @@
     "isNew": false
   },
   {
-    "id": 206,
+    "id": 209,
     "entity": "Humb",
     "country": "Lithuania",
     "authority": "Bank of Lithuania (LSC)",
@@ -2155,7 +2186,7 @@
     "isNew": false
   },
   {
-    "id": 207,
+    "id": 210,
     "entity": "Cvetpay",
     "country": "Lithuania",
     "authority": "Bank of Lithuania (LSC)",
@@ -2165,7 +2196,7 @@
     "isNew": false
   },
   {
-    "id": 208,
+    "id": 211,
     "entity": "WCT Pay",
     "country": "Lithuania",
     "authority": "Bank of Lithuania (LSC)",
@@ -2175,7 +2206,7 @@
     "isNew": false
   },
   {
-    "id": 209,
+    "id": 212,
     "entity": "GoFinans",
     "country": "Lithuania",
     "authority": "Bank of Lithuania (LSC)",
@@ -2185,7 +2216,7 @@
     "isNew": false
   },
   {
-    "id": 210,
+    "id": 213,
     "entity": "Orizon Finanse",
     "country": "Lithuania",
     "authority": "Bank of Lithuania (LSC)",
@@ -2195,7 +2226,7 @@
     "isNew": false
   },
   {
-    "id": 211,
+    "id": 214,
     "entity": "Beaver Dealer",
     "country": "Lithuania",
     "authority": "Bank of Lithuania (LSC)",
@@ -2205,7 +2236,7 @@
     "isNew": false
   },
   {
-    "id": 212,
+    "id": 215,
     "entity": "BlackFort Pay",
     "country": "Lithuania",
     "authority": "Bank of Lithuania (LSC)",
@@ -2215,7 +2246,7 @@
     "isNew": false
   },
   {
-    "id": 213,
+    "id": 216,
     "entity": "POD Part Of Dream",
     "country": "Lithuania",
     "authority": "Bank of Lithuania (LSC)",
@@ -2225,7 +2256,7 @@
     "isNew": false
   },
   {
-    "id": 214,
+    "id": 217,
     "entity": "UAB Exchange",
     "country": "Lithuania",
     "authority": "Bank of Lithuania (LSC)",
@@ -2235,7 +2266,7 @@
     "isNew": false
   },
   {
-    "id": 215,
+    "id": 218,
     "entity": "Xpay Global",
     "country": "Lithuania",
     "authority": "Bank of Lithuania (LSC)",
@@ -2245,7 +2276,7 @@
     "isNew": false
   },
   {
-    "id": 216,
+    "id": 219,
     "entity": "Roqqu",
     "country": "Lithuania",
     "authority": "Bank of Lithuania (LSC)",
@@ -2255,7 +2286,7 @@
     "isNew": false
   },
   {
-    "id": 217,
+    "id": 220,
     "entity": "MEXC",
     "country": "Netherlands",
     "authority": "Netherlands Authority for the Financial Markets (AFM)",
@@ -2265,7 +2296,7 @@
     "isNew": false
   },
   {
-    "id": 218,
+    "id": 221,
     "entity": "LWEX",
     "country": "Slovakia",
     "authority": "National Bank of Slovakia (NBS)",
