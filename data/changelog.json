@@ -1,5 +1,30 @@
 [
   {
+    "date": "2026-12-11",
+    "timestamp": "2026-12-11T02:48:33.956Z",
+    "changes": {
+      "casps": {
+        "added": [
+          "PEPPERSTONE EU LIMITED (Cyprus)",
+          "Raiffeisenbank Main-Spessart eG (Germany)",
+          "Volksbank Rhein-Lippe eG (Germany)",
+          "Volksbank Thüringen Mitte eG (Germany)",
+          "UAB Miqa (Lithuania)",
+          "Hillgate Finance B.V. (Netherlands)"
+        ],
+        "removed": []
+      },
+      "nonCompliant": {
+        "added": [
+          "Novaris Capital (Italy)",
+          "Xrunpelyx (Italy)",
+          "Flex Market Option (Italy)"
+        ],
+        "removed": []
+      }
+    }
+  },
+  {
     "date": "2026-12-04",
     "timestamp": "2026-12-04T19:56:35.476Z",
     "changes": {

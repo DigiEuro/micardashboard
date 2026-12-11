@@ -1,7 +1,7 @@
 {
   "earliest": "2025-11-20",
-  "latest": "2026-12-04",
-  "count": 28,
+  "latest": "2026-12-11",
+  "count": 29,
   "snapshots": [
     {
       "date": "2025-11-20",
@@ -281,6 +281,16 @@
         "casps": 423,
         "emts": 26,
         "non-compliant": 218
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "esmaSnapshotDate": "2026-12-10",
+      "backfilled": false,
+      "counts": {
+        "casps": 430,
+        "emts": 26,
+        "non-compliant": 221
       }
     }
   ]
